@@ -3,7 +3,7 @@
 // 'release' is a marker: app.js checks it, so a new app.js never runs with an old copy of this file.
 const STR = {
   sq: {
-    'release': '9',
+    'release': '10',
     'nav.home': 'Pasqyra', 'nav.scan': 'Skano', 'nav.list': 'Kuponat', 'nav.warranty': 'Garancitë', 'nav.settings': 'Të dhënat',
     'lang.switch': 'EN', 'lang.label': 'Switch to English',
 
@@ -111,7 +111,7 @@ const STR = {
     'home.k.receipts': 'Kupona', 'home.k.vs': 'Ndryshimi', 'home.k.vsSub': '{amount} në {month}', 'home.k.vat': 'TVSH e paguar', 'home.k.vatSub': 'nga {n} prej {m} kuponash',
     'home.declared': 'kupona të deklaruar te Tatimet', 'home.declared.missing': '{n} nuk u gjetën te Tatimet',
     'stamp.ok': 'Deklaruar', 'stamp.missing': 'Nuk u gjet', 'stamp.pending': 'Në pritje', 'stamp.sub': 'Tatimet',
-    'r.net': 'Pa TVSH', 'd.credit': 'Kupon është bërë nga',
+    'r.net': 'Pa TVSH', 'd.credit': 'Kupon është bërë nga', 'foot.madeby': 'Kupon është një produkt i',
     'home.cheaper': 'Më lirë diku tjetër', 'home.cheaper.line': '{price} te {store}, ti pagove {paid} te {last}', 'home.cheaper.all': 'Të gjitha çmimet',
     'share.btn': 'Ndaje si foto', 'share.title': '{month} im', 'share.spent': 'shpenzuar me kupona', 'share.upto': 'deri më {day}',
     'share.receipts': 'Kupona', 'share.declared': 'Deklaruar te Tatimet', 'share.top': 'Më shumë për', 'share.foot': 'Skano kuponat e tu',
@@ -299,7 +299,7 @@ const STR = {
     'home.k.receipts': 'Receipts', 'home.k.vs': 'Change', 'home.k.vsSub': '{amount} in {month}', 'home.k.vat': 'VAT paid', 'home.k.vatSub': 'from {n} of {m} receipts',
     'home.declared': 'receipts declared to the tax authority', 'home.declared.missing': '{n} not found at the tax authority',
     'stamp.ok': 'Declared', 'stamp.missing': 'Not found', 'stamp.pending': 'Pending', 'stamp.sub': 'Tax portal',
-    'r.net': 'Excl. VAT', 'd.credit': 'Kupon is made by',
+    'r.net': 'Excl. VAT', 'd.credit': 'Kupon is made by', 'foot.madeby': 'Kupon is a product of',
     'home.cheaper': 'Cheaper elsewhere', 'home.cheaper.line': '{price} at {store}, you paid {paid} at {last}', 'home.cheaper.all': 'All prices',
     'share.btn': 'Share as image', 'share.title': 'My {month}', 'share.spent': 'spent on receipts', 'share.upto': 'up to {day}',
     'share.receipts': 'Receipts', 'share.declared': 'Declared to the tax authority', 'share.top': 'Most spent on', 'share.foot': 'Scan your receipts',

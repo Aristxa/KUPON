@@ -1,9 +1,9 @@
 // Kupon service worker: network first for our own files, cache as the offline fallback.
-const CACHE = 'kupon-v9';
+const CACHE = 'kupon-v10';
 const SHELL = [
   './', 'index.html', 'css/app.css', 'manifest.webmanifest',
   'js/app.js', 'js/i18n.js', 'js/icons.js', 'js/portal.js', 'js/qr.js', 'js/store.js', 'js/ocr.js', 'js/sync.js', 'js/config.js', 'js/remind.js',
-  'vendor/jsQR.js', 'fonts/archivo-normal.woff2', 'fonts/newsreader-normal.woff2', 'fonts/newsreader-italic.woff2', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
+  'vendor/jsQR.js', 'fonts/archivo-normal.woff2', 'fonts/newsreader-normal.woff2', 'fonts/newsreader-italic.woff2', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/novaris-logo-ink.svg', 'icons/novaris-logo-paper.svg',
 ];
 
 self.addEventListener('install', e => {
