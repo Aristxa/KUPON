@@ -163,6 +163,7 @@ label.btn { font-size: .95rem; font-weight: 650; letter-spacing: 0; text-transfo
 /* ---------- first open ---------- */
 .empty { padding: 28px 0 8px; }
 .empty .kicker { margin: 0 0 18px; }
+.kicker a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .empty h1 { font-size: clamp(2.9rem, 15vw, 4.4rem); line-height: .9; margin: 0 0 20px; }
 .empty h1 em { font-style: normal; color: var(--accent); display: block; }
 .empty .serif { max-width: 30ch; margin: 0 0 26px; }

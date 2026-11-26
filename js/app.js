@@ -174,7 +174,7 @@ function renderHome() {
   if (!all.length) {
     el.innerHTML = `
       <div class="empty">
-        <p class="kicker">${esc(t('home.empty.kicker'))}</p>
+        <p class="kicker">${esc(t('home.empty.kicker')).replace('Novaris Labs', '<a href="https://www.novaris.al/" target="_blank" rel="noopener">Novaris Labs</a>')}</p>
         <h1>${esc(t('home.empty.h1a'))} <em>${esc(t('home.empty.h1b'))}</em></h1>
         <p class="serif">${esc(t('home.empty.lead'))}</p>
         <a class="btn cobalt big" href="#scan">${icon('qr_code')}<span>${esc(t('home.empty.cta'))}</span></a>
@@ -2154,7 +2154,7 @@ setLang(db.pref('lang') || 'sq');
 applyStatic();
 // Right after an update the browser may still hold an older i18n.js from before it. Fetch the
 // app's files fresh once and reload, rather than show text keys. ('release' must match i18n.js.)
-if (t('release') !== '8' && !sessionStorage.getItem('kupon.refreshed')) {
+if (t('release') !== '9' && !sessionStorage.getItem('kupon.refreshed')) {
   sessionStorage.setItem('kupon.refreshed', '1');
   Promise.all(['js/i18n.js', 'js/app.js', 'js/store.js', 'js/sync.js', 'js/ocr.js', 'js/config.js', 'js/portal.js', 'js/qr.js', 'js/icons.js', 'js/remind.js', 'css/app.css']
     .map(u => fetch(u, { cache: 'reload' }).catch(() => {}))).finally(() => location.reload());
