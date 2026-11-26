@@ -96,10 +96,10 @@ p { margin: .4rem 0; }
 
 main { max-width: 640px; margin: 0 auto; padding: 8px 16px 0; }
 .site-credit { max-width: 640px; margin: 36px auto 0; padding: 14px 16px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: .8rem; color: var(--muted); }
-.site-credit a { color: var(--muted); display: inline-flex; }
-.site-credit img { height: 14px; width: auto; }
-.site-credit .nv-paper { display: none; }
-@media (prefers-color-scheme: dark) { .site-credit .nv-ink { display: none; } .site-credit .nv-paper { display: inline; } }
+.site-credit .foot-line { margin: 0; }
+.site-credit a { color: var(--muted); }
+.site-credit .nv-logo-inline { display: inline-block; height: 14px; width: auto; vertical-align: -3px; }
+@media (prefers-color-scheme: dark) { .site-credit .nv-logo-inline { filter: invert(1); } }
 
 .banner {
   display: flex; gap: 12px; align-items: center; justify-content: space-between;
