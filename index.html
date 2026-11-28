@@ -38,7 +38,14 @@
   <div class="banner warn" id="persist-warning" hidden><span data-i18n="store.nopersist"></span></div>
 
   <main>
-    <section class="view" id="view-home"></section>
+    <section class="view" id="view-home">
+      <!-- Shown before the app starts (and to crawlers that do not run JavaScript); app.js replaces it. -->
+      <div class="empty">
+        <p class="kicker">Kupon · nga Novaris Labs</p>
+        <h1>Skano kuponin. <em>Shih ku shkojnë paratë.</em></h1>
+        <p class="serif">Mjafton kodi QR në fund të kuponit tatimor: dyqani, artikujt, TVSH dhe nëse kuponi është deklaruar. Pa llogari, të dhënat mbeten në telefon.</p>
+      </div>
+    </section>
     <section class="view" id="view-scan" hidden></section>
     <section class="view" id="view-list" hidden></section>
     <section class="view" id="view-warranty" hidden></section>
@@ -60,7 +67,7 @@
   <dialog id="sheet"><div id="sheet-body" tabindex="-1"></div></dialog>
   <div id="toast" role="status" aria-live="polite" hidden></div>
 
-  <noscript><p class="pad">Kupon needs JavaScript.</p></noscript>
+  <noscript><p class="pad">Kupon punon në shfletues me JavaScript të aktivizuar. Kupon needs JavaScript.</p></noscript>
   <script type="module" src="js/app.js"></script>
 </body>
 </html>
